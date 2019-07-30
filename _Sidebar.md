@@ -1,4 +1,5 @@
-### 目录  
+### 目录
+
 - [首页](Home)
 - 快速入门
   - [概要](快速入门-概要) 
@@ -40,9 +41,11 @@
 - 开发和使用
   - [版本计划](开发和使用-版本计划)
   - [做出贡献的人](开发和使用-做出贡献的人)
-  
+
+------
+
 ### 何方博客  
-[https://hefang.link](https://hefang.link)
+[https://hefang.link](https://hefang.link "点击访问何方博客")
 
 ### 何方博客微信公众号  
 ![何方博客微信公众号](https://open.weixin.qq.com/qr/code?username=hefangblog)
