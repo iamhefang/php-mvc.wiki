@@ -7,7 +7,7 @@
   - [配置](快速入门-配置)
   - [目录结构](快速入门-目录结构)
   - [名词解释](快速入门-名词解释)
-  - 请求和响应
+  - [请求和响应](快速入门-请求和响应)
   - 视图和模板
   - 表单和通用视图
   - 静态文件
@@ -54,3 +54,7 @@
 
 ### 何方博客微信公众号  
 ![何方博客微信公众号](https://open.weixin.qq.com/qr/code?username=hefangblog)
+
+### 何方的知乎专栏
+
+[zhuanlan.zhihu.com/iamhefang](https://zhuanlan.zhihu.com/iamhefang)
